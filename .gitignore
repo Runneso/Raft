@@ -1,0 +1,6 @@
+/data/
+*.exe
+.idea/
+__pycache__/
+/docs/plan.md
+/benchmarks/_logs/
